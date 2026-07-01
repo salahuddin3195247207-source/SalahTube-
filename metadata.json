@@ -1,0 +1,6 @@
+{
+  "name": "Salahtube",
+  "description": "A TikTok-inspired short-form video sharing mobile application with local Room DB, full-screen vertical feed, video uploads, search, comments, and profile tab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
